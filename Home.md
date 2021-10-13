@@ -9,6 +9,13 @@ I started this project to experiment around with music theory concepts as I star
 - Music theory tutorial mode (sensei mode)
 - Show guitar chord positions on a text fretboard
 
+#### Ideas for next updates:
+- Circle of fifths: produce all chords of a key
+- chord inversion
+- play sequence of chords expressed in the standard way (C, Cm, C7, C+, Cdim, Csus..)
+- Code structure: Scales/ chords are classes
+- Different wave types (square/triangle) for different sound flavors.
+
 #### Future ideas:
 - Add colors to note names when printed out.
 - Make this project a backend for an interactive web page.
