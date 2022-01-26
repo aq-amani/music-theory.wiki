@@ -8,9 +8,10 @@ I started this project to experiment around with music theory concepts as I star
 - All basic functionality related to music theory concepts is implemented.
 - Music theory tutorial mode (sensei mode)
 - Show guitar chord positions on a text fretboard
+- Circle of fifths: produce all chords of a key and play chord progresions
+- Support for midi playback
 
 #### Ideas for next updates:
-- Circle of fifths: produce all chords of a key
 - chord inversion
 - play sequence of chords expressed in the standard way (C, Cm, C7, C+, Cdim, Csus..)
 - Code structure: Scales/ chords are classes
